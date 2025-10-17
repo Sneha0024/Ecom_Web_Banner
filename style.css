@@ -1,0 +1,198 @@
+body {
+  margin: 0;
+}
+
+.blob-btn {
+  display: block; /* Allows proper sizing and padding for <a> */
+  position: relative;
+  width: 170px;
+  padding: 14px 24px; /* Adjusted padding for a smaller button */
+  text-align: center;
+  text-transform: uppercase;
+  color: #e4adb0;
+  font-size: 22px;
+  font-weight: bold;
+  background-color: white;
+  outline: none;
+  border: 3px solid #fff;
+  border-radius: 36px;
+  cursor: pointer; /* Makes it look clickable */
+  overflow: hidden;
+  transition: color 0.3s;
+  z-index: 1;
+  text-decoration: none;
+  margin-bottom: 20px;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.15);
+}
+
+.blob-btn:hover {
+  color: #fff; /* Change text color on hover */
+}
+
+.blob-btn__text {
+  position: relative; /* Ensure the text is above the blobs */
+  z-index: 1; /* Keeps the text above the blobs */
+  transition: 0.06s; /* Add transition for smooth color change */
+}
+
+.blob-btn__blobs {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  filter: url("#goo");
+  overflow: hidden;
+  border-radius: 26px;
+}
+
+.blob-btn__blob {
+  position: absolute;
+
+  width: 25%;
+  height: 100%;
+  background: #e4adb0;
+  border-radius: 100%;
+  transform: translate3d(0, 150%, 0) scale(1.7);
+  transition: transform 0.45s;
+}
+
+.blob-btn__blob:nth-child(1) {
+  left: 0%;
+  transition-delay: 0s;
+}
+.blob-btn__blob:nth-child(2) {
+  left: 30%;
+  transition-delay: 0.08s;
+}
+.blob-btn__blob:nth-child(3) {
+  left: 60%;
+  transition-delay: 0.16s;
+}
+.blob-btn__blob:nth-child(4) {
+  left: 90%;
+  transition-delay: 0.24s;
+}
+
+.blob-btn:hover .blob-btn__blob {
+  transform: translateZ(0) scale(1.7); /* Blobs rise when hovered */
+}
+
+.hero-banner-desktop {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0px 0px 0px 0px; /* Set right padding to 0 */
+  background-color: #e4adb0;
+  position: relative;
+  height: 500px !important;
+}
+
+.text-content {
+  max-width: 50%;
+  margin-left: auto;
+  margin-right: auto;
+  font-family: Poppins;
+}
+
+.text-content h1 {
+  font-size: 46px;
+  color: #000;
+  font-weight: 600;
+  margin-top: 0px;
+}
+
+.text-content p {
+  font-size: 26px;
+  margin-bottom: 20px;
+  color: #000;
+  font-weight: 600;
+}
+
+.icon-text {
+  display: flex;
+  align-items: center;
+  font-size: 21px;
+  margin-bottom: 10px;
+  color: #000;
+}
+
+.icon-text svg,
+.icon-text img {
+  margin-right: 10px;
+  fill: black;
+  max-height: 40px;
+}
+
+.image-content img {
+  max-width: 500px; /* Ensure the image isn't too large for the layout */
+  height: auto;
+  margin-right: 0; /* Remove any margin on the right */
+}
+
+.eyee3 {
+  max-width: 46px !important;
+  border-radius: 8px;
+  margin-right: 11px !important;
+}
+
+.header22 {
+  position: absolute;
+  text-align: center;
+  background: transparent;
+  color: white;
+  width: 100%;
+  left: 0;
+
+  bottom: 0;
+}
+
+.waves {
+  position: relative;
+  width: 100%;
+  height: 15vh;
+  margin-bottom: -7px; /*Fix for safari gap*/
+  min-height: 100px;
+  max-height: 150px;
+}
+
+/* Animation */
+
+.parallax > use {
+  animation: move-forever 25s cubic-bezier(0.55, 0.5, 0.45, 0.5) infinite;
+}
+.parallax > use:nth-child(1) {
+  animation-delay: -2s;
+  animation-duration: 7s;
+}
+.parallax > use:nth-child(2) {
+  animation-delay: -3s;
+  animation-duration: 10s;
+}
+.parallax > use:nth-child(3) {
+  animation-delay: -4s;
+  animation-duration: 13s;
+}
+.parallax > use:nth-child(4) {
+  animation-delay: -5s;
+  animation-duration: 20s;
+}
+@keyframes move-forever {
+  0% {
+    transform: translate3d(-90px, 0, 0);
+  }
+  100% {
+    transform: translate3d(85px, 0, 0);
+  }
+}
+/*Shrinking for mobile*/
+@media (max-width: 768px) {
+  .waves {
+    height: 40px;
+    min-height: 40px;
+  }
+}
+
+a {
+  text-decoration: none;
+}
